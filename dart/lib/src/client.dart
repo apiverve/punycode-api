@@ -50,7 +50,7 @@ final _formatPatterns = {
 ///
 /// Parameters:
 /// * [text] (required) - Unicode label, domain, email address or URL to encode; only the domain of an email or the host of a URL is converted (max 1000 characters) [minLength: 1, maxLength: 1000]
-/// * [mode] - Conversion mode
+/// * [mode] - encode or decode; when omitted, an all-ASCII input with an xn-- label is decoded and anything else is encoded
 class PunycodeClient {
   final String apiKey;
   final String baseUrl;
