@@ -17,7 +17,7 @@ namespace APIVerve.API.PunycodeConverter
         public string Text { get; set; }
 
         /// <summary>
-        /// Conversion mode
+        /// encode or decode; when omitted, an all-ASCII input with an xn-- label is decoded and anything else is encoded
         /// </summary>
         [JsonProperty("mode")]
         public string Mode { get; set; }
