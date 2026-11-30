@@ -37,7 +37,9 @@ paths:
           schema:
             type: string
           required: false
-          description: Conversion mode
+          description: >-
+            encode or decode; when omitted, an all-ASCII input with an xn--
+            label is decoded and anything else is encoded
           example: encode
       responses:
         '200':
