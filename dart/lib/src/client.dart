@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/punycode?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [text] (required) - Unicode label, domain, email address or URL to encode; only the domain of an email or the host of a URL is converted (max 1000 characters) [minLength: 1, maxLength: 1000]
+/// * [text] (required) - Unicode label, domain, host:port, email address or URL to encode; only the domain of an email or the host of a URL or host:port is converted. Emoji and other characters outside the Basic Multilingual Plane encode as IDNA expects (🍕.ws gives xn--vi8h.ws) (max 1000 characters) [minLength: 1, maxLength: 1000]
 /// * [mode] - encode or decode; when omitted, an all-ASCII input with an xn-- label is decoded and anything else is encoded
 class PunycodeClient {
   final String apiKey;
