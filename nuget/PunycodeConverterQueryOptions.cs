@@ -11,7 +11,7 @@ namespace APIVerve.API.PunycodeConverter
     public class PunycodeConverterQueryOptions
     {
         /// <summary>
-        /// Unicode label, domain, email address or URL to encode; only the domain of an email or the host of a URL is converted (max 1000 characters)
+        /// Unicode label, domain, host:port, email address or URL to encode; only the domain of an email or the host of a URL or host:port is converted. Emoji and other characters outside the Basic Multilingual Plane encode as IDNA expects (🍕.ws gives xn--vi8h.ws) (max 1000 characters)
         /// </summary>
         [JsonProperty("text")]
         public string Text { get; set; }
