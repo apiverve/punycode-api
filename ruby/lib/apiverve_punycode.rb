@@ -4,6 +4,6 @@ require_relative "apiverve_punycode/client"
 
 module APIVerve
   module Punycode
-    VERSION = "1.2.8"
+    VERSION = "1.2.9"
   end
 end
